@@ -64,6 +64,20 @@ X-Api-Key: LOCAL-这里换成接口秘钥
 
 完整的启动、更新和接口说明在 [使用说明.md](使用说明.md)。
 
+## 让智能体自己会用
+
+把技能装进 Cursor、Codex 或其他支持 Agent Skills 的工具后，用户在自己的项目里询问限值、效力，或问数据从哪里获取时，智能体会按技能去启动服务、查询，或提示去购买时的下单页下单。
+
+只安装技能目录，不必把整个仓库拉下来保存：
+
+```text
+npx skills add https://github.com/iam11shan/std-node/tree/main/skills/std-node --skill std-node -a cursor
+```
+
+Codex 把 `-a cursor` 换成 `-a codex`。其他工具把 `skills/std-node` 这个文件夹复制到该工具的技能目录。文件夹里要有 `SKILL.md`。
+
+技能只是用法说明。真正查数据，仍然要在本机运行部署包。
+
 ## 查一条数据
 
 ```text
