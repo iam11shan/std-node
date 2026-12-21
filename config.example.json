@@ -1,0 +1,12 @@
+{
+  "key": "",
+  "keys": [],
+  "host": "127.0.0.1",
+  "port": 8766,
+  "data_dir": "data",
+  "upstream": "https://www.wangpluson.com/std",
+  "sync_hours": 24,
+  "web": true,
+  "admin_user": "admin",
+  "admin_password": ""
+}
